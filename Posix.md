@@ -1,6 +1,6 @@
 
 ***
-# Parallel computing :  Blur effect
+# Parallel computing :  Blur effect whit Posix
 
 > POSIX significa Portable Operating System Interface (for Unix).  Es un estándar orientado a facilitar la creación de aplicaciones aplicaciones confiables y portables. La mayoría de las versiones populares de UNIX ( Linux, Mac OS X) están cumpliendo este estándar en gran medida. La biblioteca para el manejo de hilos en POSIX es pthread.
 
