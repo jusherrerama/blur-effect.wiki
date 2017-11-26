@@ -6,9 +6,21 @@
 
 > El gran auge de este modelo de programación está basado en las notables ventajas que posee su implementación en distintos sectores de la industria, ciencia e investigación en relación con el rendimiento y costo de operación. Adicionalmente se ha presentado como una solución a las limitaciones físicas que impiden el aumento de las frecuencias de los procesadores actuales.  
 
+
+![car](https://github.com/jusherrerama/blur-effect/blob/master/1080.png)
+
 > Un software codificado con base en el paradigma paralelo posee mayor complejidad que uno secuencial, ya que se necesita considerar eventos adicionales, distintos, que podrían afectar la correctitud de los algoritmos. Cabe resaltar que no todos los programas se pueden paralelizar, dado que, existen procesos que requieren del resultado o información de un proceso anterior para completar su procedimiento y obtener un correcto funcionamiento.  
 
-> En el caso de estudio presentado a través del artículo, se realiza un proceso de alteración a distintas imágenes. El objetivo es aplicar varios niveles del efecto de difuminado o borroso, y comparar la diferencia que existe en el uso del mismo algoritmo de forma paralelizada con distintos números de hilos.
+> En el caso de estudio presentado en este repositorio, se realiza un proceso de alteración a distintas imágenes. El objetivo es aplicar varios niveles del efecto de difuminado o borroso, y comparar la diferencia que existe en el uso del mismo algoritmo de forma paralelizada con distintos números de hilos.
+
+>  Existen multiples modelos de programación paralela . Un modelo de programación paralela es un modelo para escribir programas paralelos los cuáles pueden ser compilados y ejecutados. El valor de un modelo de programación puede ser juzgado por su generalidad (Si las soluciones ofrecidas son óptimas a comparación de diferentes arquitecturas o soluciones existentes), y su rendimiento (Eficiencia, precisión o velocidad de la ejecución). 
+
+![car](https://github.com/jusherrerama/blur-effect/blob/master/1080.png)
+ 
+>  Este efecto fue implementado con modelos diferentes (POSIX, OpenMP y CUDA) , es decir se realizo 3 programas diferentes:
+- blur-effect.c  - Para POSIX
+- blur-effect-omp.c - Para OpenMP
+- gpu.cu - Para CUDA
 
 
 ***
