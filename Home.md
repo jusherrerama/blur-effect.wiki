@@ -1,6 +1,6 @@
 
 ***
-# Parallel computing :  Blur effect
+# Parallel computing :  [Blur effect](https://github.com/jusherrerama/blur-effect/wiki/BLur-effect)
 
 ***
 ![par](https://github.com/jusherrerama/blur-effect/blob/master/wiki/parallel.jpg)
@@ -21,8 +21,8 @@
 ![models](https://github.com/jusherrerama/blur-effect/blob/master/wiki/models.png)
  ***
 >  Este efecto fue implementado con modelos diferentes (POSIX, OpenMP y CUDA) , es decir se realizo 3 programas diferentes:
-- blur-effect.c  - Para POSIX
-- blur-effect-omp.c - Para OpenMP
-- gpu.cu - Para CUDA
+- blur-effect.c  - Para [Posix](https://github.com/jusherrerama/blur-effect/wiki/Posix)
+- blur-effect-omp.c - Para [OpenMP](https://github.com/jusherrerama/blur-effect/wiki/OpenMP)
+- gpu.cu - Para  [CUDA](https://github.com/jusherrerama/blur-effect/wiki/CUDA)
 
 
