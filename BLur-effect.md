@@ -3,8 +3,8 @@
 #  Blur effect
 
 > Hay múltiples métodos para volver borrosa una imagen. En este caso se utilizó un método gausiano de sacar el promedio de los vecinos de un pixel y reemplazarlo por el resultado. El método de desenfoque gaussiano  actúa sobre cada píxel  , estableciendo su valor como el promedio de todos los valores de los píxeles incluidos en un radio definido (kernel). Un valor alto producirá una mayor efecto de desenfoque. Se genera un efecto similar al de una fotografía tomada con una cámara fotográfica desenfocada.
-### *  Estructura del algoritmo 
->  Dada una imagen de $n \times m$ píxeles, para cada píxel se hallará el promedio entre sus vecinos cercanos definido por un kernel _k_ , dada la condición `3 <= k <= 15.`
+###   Estructura del algoritmo 
+>  Dada una imagen de _n x m_ píxeles, para cada píxel se hallará el promedio entre sus vecinos cercanos definido por un kernel _k_ , dada la condición `3 <= k <= 15.`
 ***
 ![Kernel](https://github.com/jusherrerama/blur-effect/blob/master/wiki/kernel.png)
 ***
