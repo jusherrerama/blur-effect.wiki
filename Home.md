@@ -1,6 +1,6 @@
 
 ***
-# HOME 
+# Parallel computing :  Blur effect
 
 > El paralelismo computacional es un paradigma de programación que consiste en ejecutar múltiples instrucciones de forma simultánea mediante el uso de procesadores multicore. El principio básico de la paralelización es dividir grandes procesos en varios de menor cantidad de instrucciones y que se ejecuten de forma sincrónizada, con la expectativa de que su tiempo de ejecución se disminuya respecto al proceso secuencial. Existen distintas formas de paralelismo, entre las más destacadas se encuentran a nivel de instrucción, de datos y de tareas.  
 
