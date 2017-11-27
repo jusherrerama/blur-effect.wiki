@@ -98,5 +98,5 @@ Donde:
 
 Lo que hace este código es multiplicar el numero de pixeles que le toca a cada hilo multiplicado por el id del hilo y así cada hilo sabrá en que pixel comenzar y en cual terminar. En el caso del ultimo hilo, este tomara los pixeles que queden.
 
-
+7. Después de tener claro los rangos, cada hilo itera sobre los arreglos con la información de los pixeles, en este caso se hallará el promedio de todas los pixeles para cada valor RGB y se le asignará el resultado al píxel posición. 
 
