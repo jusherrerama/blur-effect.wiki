@@ -39,5 +39,6 @@ La función `void read_png_file(char* file_name)`  recibe el nombre de la imagen
 
 2. Definición de la estructura `struct thread_info *tinfo;` , en la cual irán los datos que serán enviados  como parámetros a cada uno de los hilos que serán lanzados posteriormente. Estos datos serán necesarios para que el hilo sepa que pixeles de la imagen modificar(limites `int begin2; int end2;` )  y de que manera modificar los (tamaño del kernel ` int size; `).
 
+3. 
 
 
