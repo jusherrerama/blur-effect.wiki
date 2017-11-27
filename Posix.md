@@ -44,9 +44,5 @@ La función `void read_png_file(char* file_name)`  recibe el nombre de la imagen
 
 2. Definición de la estructura `struct thread_info *tinfo;` , en la cual irán los datos que serán enviados  como parámetros a cada uno de los hilos que serán lanzados posteriormente. Estos datos serán necesarios para que el hilo sepa que pixeles de la imagen modificar(limites `int begin2; int end2;` )  y de que manera modificar los (tamaño del kernel ` int size; `).
 
-3. Para el balanceo de cargas y distribución de datos entre hilos se implementó blockwise. Este método pretende de manera equitativa dividir discretamente la carga y asignar dicha cantidad a los hilos correspondientes para que operen bajo cierto conjunto el conjunto de datos. Como se comentó anteriormente, se divide  la altura del de la imagen dada en pixeles ( `height` ), entre el numero de hilos a lanzar: `divi = (height/hilos) ;`  y tambien se saca su residuo para realizar una división de cargas mas exacta.
-  `divi = (height/hilos) ;`
-  `float rest = height%hilos;`
-
-
+3. Para el balanceo de cargas y distribución de datos entre hilos se implementó blockwise. Este método pretende de manera equitativa dividir discretamente la carga y asignar dicha cantidad a los hilos correspondientes para que operen bajo cierto conjunto el conjunto de datos. Como se comentó anteriormente, se divide  la altura del de la imagen dada en pixeles ( `height` ), entre el numero de hilos a lanzar: `divi = (height/hilos) ;`. 
 
