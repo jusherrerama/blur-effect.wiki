@@ -59,7 +59,7 @@ Para el balanceo de cargas y distribución de datos entre hilos se implementó b
 2. Reservar memoria de los vectores que se necesiten  en la memoria   de la GPU , mediante `cudaMalloc`.
 -  cudaMalloc((void **)&d_bI, ( height*width ) );
 
-3. Copiar los datos de la memoria de la CPU a la memoria de la GPU , mediante `cudaMemcpy` .
+3. Copiar los datos de la memoria de la CPU a la memoria de la GPU , mediante `cudaMemcpy`, por ejemplo:
 - cudaMemcpy(d_gI, h_gI, ( height*width ) , cudaMemcpyHostToDevice);
 
 4. Para el balanceo de cargas y distribución de datos entre hilos se implementó blockwise. Este método pretende de manera equitativa dividir discretamente la carga y asignar dicha cantidad a los hilos correspondientes para que operen bajo cierto conjunto el conjunto de datos. Como se comentó anteriormente, se divide  el numero total de pixeles ( `(height) * (width )` ), entre el numero de hilos a lanzar: `divi = (height*width/numthreads) ;`.
@@ -100,3 +100,12 @@ Lo que hace este código es multiplicar el numero de pixeles que le toca a cada 
 
 7. Después de tener claro los rangos, cada hilo itera sobre los arreglos con la información de los pixeles, en este caso se hallará el promedio de todas los pixeles para cada valor RGB y se le asignará el resultado al píxel posición. 
 
+***
+![par](https://github.com/jusherrerama/blur-effect/blob/master/wiki/kernel.png)
+***
+
+8. Copiar los datos de la memoria de la GPU a la memoria de la CPU , mediante `cudaMemcpy`, por ejemplo:
+-   err = cudaMemcpy(h_rI, d_rI, size, cudaMemcpyDeviceToHost);
+
+9. Reescribir la nueva imagen con el nuevo nombre recibido en los parametros : `Write_png_file(argv[2]);`
+10. Liberar la memoria de GPU 
