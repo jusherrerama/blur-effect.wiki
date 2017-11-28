@@ -98,16 +98,17 @@ proceso del efecto borroso.
 ## Tests
 Para cada programa se ejecutaron una serie de pruebas variando la cantidad de hilos, el tamaño del kernel y la resolución de la imagen. En cada una de las carpetas se encuentra un script que correra estas pruebas.
 
-Lo que harán estos scripts es guardar en la carpeta results , los resultados de las ejecuciones del programa principal en un archivo de texto, el nombre de este archivo  empezara con el nombre de la imagen seguido del tamaño del kernel que fue utilizado y dentro de este archivo se encuentran dos columnas , una representa a los hilos y la otra al tiempo de ejecución de dicho hilo.
+Lo que harán estos scripts es guardar en la carpeta results , los resultados de las ejecuciones del programa principal en un archivo de texto, el nombre de este archivo  empezara con el nombre de la imagen seguido del tamaño del kernel que fue utilizado y dentro de este archivo se encuentran dos columnas , una representa a los hilos y la otra al tiempo de ejecución de dicho hilo. Por ejemplo el archivo 4kk3.txt guardar los resultados de la ejecucion del programa con la imagen de resolucion 4k y con un kernel de 3.
 
-Ademas de los scrpts, en cada una de las carpetas se encuentra el programa   speedup.c , el cual sera encargado de tomar los tiempos
+Ademas de los scrpts, en cada una de las carpetas se encuentra el programa   speedup.c , el cual sera encargado de tomar la informacion (tiempo e hilos) de cada uno de los archivos antes descritos para sacar   los SpeedUp de estos resultados. Este programa guarda un archivo   cuyo nombre empezara con speedup y terminraa con el nombre del archivo del cual toma la informacion. Por ejemplo speedup4kk3.txt toma el speedup del archivo 4kk3.txt.
+
 	Comando de compilación del programa speedup.c:
 
 		 gcc speedup.c  -o speedup
 	
 	Comando de ejecucion de speedup:
 
-	./speedup
+		./speedup
 
 
 - [Posix](https://github.com/jusherrerama/blur-effect/wiki/Posix)
