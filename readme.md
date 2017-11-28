@@ -127,7 +127,8 @@ Ademas de los scripts, en cada una de las carpetas se encuentra el programa   sp
 	El script de ejecucion de este programa variara de 3 hasta 1000 hilos, yendo de 30 en 30 , para cada combinacion  de tipo de imagen y tamaño de kernel.
 
 
-	Comando de ejecución de script :
+
+Comando de ejecución de script :
 
 	./script;  
 
