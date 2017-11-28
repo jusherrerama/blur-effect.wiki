@@ -39,13 +39,13 @@ Usted deberra tener intalada las siguientes librerias:
 ## Execution Example
 Para la ejecucion del programa tenga en cuenta que :
 
-imageEntrada.png: Es el nombre de la imagen a la cual se le aplicara el efecto. (4k.png)
+_imageEntrada.png:_ Es el nombre de la imagen a la cual se le aplicara el efecto. (4k.png)
  
-imageSalid.png: Es el nombre la imagen resultado luego de haberle aplicado el efecto. (4kout.png)
+_imageSalid.png:_ Es el nombre la imagen resultado luego de haberle aplicado el efecto. (4kout.png)
 
-TamañoKernel: Es un entero que definde el tamaño del kernel para aplicar el efecto.
+_TamañoKernel:_ Es un entero que definde el tamaño del kernel para aplicar el efecto.
 
-NumeroHilos: Es un entero que define el numero de hilos  que el programa lanzara cuando este relizando el 
+_NumeroHilos:_ Es un entero que define el numero de hilos  que el programa lanzara cuando este relizando el 
 proceso del efecto borroso.
 
 	- [Posix](https://github.com/jusherrerama/blur-effect/wiki/Posix)
