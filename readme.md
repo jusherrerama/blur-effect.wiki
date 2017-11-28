@@ -112,19 +112,23 @@ Ademas de los scrpts, en cada una de las carpetas se encuentra el programa   spe
 
 
 - [Posix](https://github.com/jusherrerama/blur-effect/wiki/Posix)
-	
+	El script de ejecucion de este programa variara de 1 hasta 16 hilos , para cada combinacion  de tipo de imagen y tamaño de kernel.
 
 - [OpenMP](https://github.com/jusherrerama/blur-effect/wiki/OpenMP)	
-	
+	El script de ejecucion de este programa variara de 1 hasta 16 hilos , para cada combinacion  de tipo de imagen y tamaño de kernel.
 
 - [CUDA](https://github.com/jusherrerama/blur-effect/wiki/CUDA)
+	El script de ejecucion de este programa variara de 3 hasta 1000 hilos, yendo de 30 en 30 , para cada combinacion  de tipo de imagen y tamaño de kernel.
 
 
+	Comando de ejecución de script:
+
+	./script;  
 
 ## Contributors
 
-Let people know how they can dive into the project, include important links to things like issue trackers, irc, twitter accounts if applicable.
-
+	- Sebastian Moreno
+	- Sebastián Herrera
 ## License
 
 A short snippet describing the license (MIT, Apache, etc.)
