@@ -139,6 +139,7 @@ Una vez ejecutado los scripts, en las carpetas de los resultados (dentro de las 
 
 
 Para ejecutar estos archivos basta ingresar lo siguiente por consola:
+
 	1. Entrar al entorno de gnuplot	
 		gnuplot  
 	2. Cargar el archivo de la grafica que se desea ver
