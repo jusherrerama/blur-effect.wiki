@@ -17,24 +17,30 @@ Usted deberra tener intalada las siguientes librerias:
 
 2. Installation
 	- OpenCV:
-		-sudo apt-get install libopencv-dev
-		-sudo apt-get install opencv-data	
+		- sudo apt-get install libopencv-dev
+		- sudo apt-get install opencv-data	
 	- libpng:
-		-sudo apt-get install libpng-dev
+		- sudo apt-get install libpng-dev
 
 
 ## Compilation
 - [Posix](https://github.com/jusherrerama/blur-effect/wiki/Posix)
 	
-	Comando de compilacion del programa blur-effect.cpp: " g++ -pthread blur-effect.cpp -o blur-effect `pkg-config --cflags --libs opencv` "
+	Comando de compilacion del programa blur-effect.cpp: 
+
+ g++ -pthread blur-effect.cpp -o blur-effect `pkg-config --cflags --libs opencv` 
 
 - [OpenMP](https://github.com/jusherrerama/blur-effect/wiki/OpenMP)
 
-	Comando de compilacion del programa blur-effect.cpp: g++ -fopenmp blur-effect.cpp -o blur-effect `pkg-config --cflags --libs opencv`
+	Comando de compilacion del programa blur-effect.cpp:
+
+ g++ -fopenmp blur-effect.cpp -o blur-effect `pkg-config --cflags --libs opencv`
 
 - [CUDA](https://github.com/jusherrerama/blur-effect/wiki/CUDA)
 	
-	Comando de compilacion del programa gpu.cu : make
+	Comando de compilacion del programa gpu.cu :
+
+ make
 
 ## Execution Example
 En cada una de las carpetas  se encuentran 3 imagenes con diferente resoluciones ( 4k, 1080p , 720p ), 
