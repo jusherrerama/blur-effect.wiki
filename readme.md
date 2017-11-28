@@ -54,12 +54,9 @@ En cada una de las carpetas  se encuentran 3 imágenes con diferente resolucione
 
 Para la ejecución del programa tenga en cuenta que :
 
-_imageEntrada.png:_ Es el nombre de la imagen a la cual se le aplicara el efecto. (4k.png)
- 
-_imageSalid.png:_ Es el nombre la imagen resultado luego de haberle aplicado el efecto. (4kout.png)
-
+_imageEntrada.png:_ Es el nombre de la imagen a la cual se le aplicara el efecto. (4k.png). 
+_imageSalid.png:_ Es el nombre la imagen resultado luego de haberle aplicado el efecto. (4kout.png).
 _TamañoKernel:_ Es un entero que define el tamaño del kernel para aplicar el efecto.
-
 _NumeroHilos:_ Es un entero que define el numero de hilos  que el programa lanzara cuando este relizando el 
 proceso del efecto borroso.
 
