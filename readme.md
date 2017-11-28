@@ -10,9 +10,10 @@ En este repositoro encontrara 3 carpetas con el nombre de uno de los modelos de 
  
 ## Prerequisites and installation
 1. Prerequisites
-Usted deberá tener instaladas las siguientes librerías:
+Usted debera tener instalado: 
 	- OpenCV.
 	- libpng.
+	- gnuplot.
 
 
 2. Installation
@@ -21,6 +22,8 @@ Usted deberá tener instaladas las siguientes librerías:
 		- sudo apt-get install opencv-data	
 	- libpng:
 		- sudo apt-get install libpng-dev
+	- gnuplot
+		- sudo apt-get install gnuplot
 
 
 ## Compilation
@@ -97,7 +100,7 @@ Para cada programa se ejecutaron una serie de pruebas variando la cantidad de hi
 
 Lo que harán estos scripts es guardar en la carpeta results , los resultados de las ejecuciones del programa principal en un archivo de texto, el nombre de este archivo  empezara con el nombre de la imagen seguido del tamaño del kernel que fue utilizado y dentro de este archivo se encuentran dos columnas , una representa a los hilos y la otra al tiempo de ejecución de dicho hilo. Por ejemplo el archivo 4kk3.txt guardar los resultados de la ejecucion del programa con la imagen de resolucion 4k y con un kernel de 3.
 
-Ademas de los scrpts, en cada una de las carpetas se encuentra el programa   speedup.c , el cual sera encargado de tomar la informacion (tiempo e hilos) de cada uno de los archivos antes descritos para sacar   los SpeedUp de estos resultados. Este programa guarda un archivo   cuyo nombre empezara con speedup y terminraa con el nombre del archivo del cual toma la informacion. Por ejemplo speedup4kk3.txt toma el speedup del archivo 4kk3.txt.
+Ademas de los scripts, en cada una de las carpetas se encuentra el programa   speedup.c , el cual sera encargado de tomar la informacion (tiempo e hilos) de cada uno de los archivos antes descritos para sacar   los SpeedUp de estos resultados. Este programa guarda un archivo   cuyo nombre empezara con speedup y terminraa con el nombre del archivo del cual toma la informacion. Por ejemplo speedup4kk3.txt toma el speedup del archivo 4kk3.txt. Los scripts tambien ejecutan este programa.
 
 	Comando de compilación del programa speedup.c:
 
@@ -125,7 +128,24 @@ Ademas de los scrpts, en cada una de las carpetas se encuentra el programa   spe
 
 	./script;  
 
+## Graph the results
+Una vez ejecutado los scripts, en las carpetas de los resultados (dentro de las carpetas de cada modelo) , habra 6 archivos que seran los encargados de graficar nuestros resultados para una mejor interpretacion de ellos. Estos archivos son:
+- t_4k.p :  Archivo para graficar el numero de hilos vs el tiempo para una imagen de resolucion de 4k con todos los tamaños de kernel (3...15).
+- t_1080.p  :  Archivo para graficar el numero de hilos vs el tiempo para una imagen de resolucion de 1080p con todos los tamaños de kernel (3...15).
+- t_720.p :  Archivo para graficar el numero de hilos vs el tiempo para una imagen de resolucion de 720p con todos los tamaños de kernel (3...15).
+- ts_4k.p :  Archivo para graficar el numero de hilos vs el SpeedUp para una imagen de resolucion de 4k con todos los tamaños de kernel (3...15).
+- ts_1080.p :  Archivo para graficar el numero de hilos vs el SpeedUp para una imagen de resolucion de 1080p con todos los tamaños de kernel (3...15).
+- ts_720.p :  Archivo para graficar el numero de hilos vs el SpeedUp para una imagen de resolucion de 720p con todos los tamaños de kernel (3...15).
+
+
+Para ejecutar estos archivos basta ingresar lo siguiente por consola:
+	1. Entrar al entorno de gnuplot	
+		gnuplot  
+	2. Cargar el archivo de la grafica que se desea ver
+		load 'nombre_del arcivo'
+	
 ## Contributors
+
 
 	- Sebastian Moreno
 	- Sebastián Herrera
