@@ -64,6 +64,7 @@ _NumeroHilos:_ Es un entero que define el numero de hilos  que el programa lanza
 proceso del efecto borroso.
 
 - [Posix](https://github.com/jusherrerama/blur-effect/wiki/Posix)
+
 	Para este caso el numero de hilos podrá variar entre 1 y 16.
 
 	Comando de ejecución de blur-effect:	
@@ -74,6 +75,7 @@ proceso del efecto borroso.
 	Al terminar la ejecución, la imagen con el efecto borroso aplicado es mostrado en pantalla.
 
 - [OpenMP](https://github.com/jusherrerama/blur-effect/wiki/OpenMP)	
+
 	Para este caso el numero de hilos podra variar entre 1 y 16.
 	
 	Comando de ejecución de blur-effect:
@@ -84,6 +86,7 @@ proceso del efecto borroso.
 	Al terminar la ejecución, la imagen con el efecto borroso aplicado es mostrado en pantalla.
 
 - [CUDA](https://github.com/jusherrerama/blur-effect/wiki/CUDA)
+
 	Para este caso el numero de hilos podrá variar entre 1 y (es recomendable)   tres veces el numero de cores de la gpu .
 
 	Comando de ejecución de gpu.cu :
