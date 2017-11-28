@@ -6,7 +6,7 @@ En el caso de estudio presentado en este repositorio, se realiza un proceso de a
 - [OpenMP](https://github.com/jusherrerama/blur-effect/wiki/OpenMP)
 - [CUDA](https://github.com/jusherrerama/blur-effect/wiki/CUDA)
 
-En este repositoro encontrara 3 carpetas con el nombre de uno de los modelos de programacion implementado, dentro de cada una de estas encontrara  los archivos necesarios para la compilacion y la ejecicion del programa, ademas de una carpeta con los resultados de la ejecucion. 
+En este repositoro encontrara 3 carpetas con el nombre de uno de los modelos de programacion implementado, dentro de cada una de estas encontrara  los archivos necesarios para la compilacion y la ejecicion del programa, ademas de una carpeta con los resultados de la ejecucion de los programas con todos los kernels ( 3,5,7,9,11,13.15 ) y todas las imagenes ( 4k.jpg , 1080.jpg , 720.jpg ). 
  
 ## Prerequisites and installation
 1. Prerequisites
@@ -37,6 +37,8 @@ Usted deberra tener intalada las siguientes librerias:
 	Comando de compilacion del programa gpu.cu : make
 
 ## Execution Example
+En cada una de las carpetas  se encuentran 3 imagenes con diferente resoluciones ( 4k, 1080p , 720p ), 
+
 Para la ejecucion del programa tenga en cuenta que :
 
 _imageEntrada.png:_ Es el nombre de la imagen a la cual se le aplicara el efecto. (4k.png)
@@ -48,15 +50,24 @@ _TamañoKernel:_ Es un entero que definde el tamaño del kernel para aplicar el 
 _NumeroHilos:_ Es un entero que define el numero de hilos  que el programa lanzara cuando este relizando el 
 proceso del efecto borroso.
 
-	- [Posix](https://github.com/jusherrerama/blur-effect/wiki/Posix)
+- [Posix](https://github.com/jusherrerama/blur-effect/wiki/Posix)
+	Para este caso el numero de hilos podra variar entre 1 y 16.
+
+	Comando de ejecucion de blur-effect:	
+
+	./blur-effect imageEntrada.png TamañoKernel NumeroHilos;
+
+- [OpenMP](https://github.com/jusherrerama/blur-effect/wiki/OpenMP)	
+	Para este caso el numero de hilos podra variar entre 1 y 16.
 	
-	./blur-effect imageEntrada.png TamañoKernel NumeroHilos;
-
-	- [OpenMP](https://github.com/jusherrerama/blur-effect/wiki/OpenMP)	
+	Comando de ejecucion de blur-effect:
 
 	./blur-effect imageEntrada.png TamañoKernel NumeroHilos;
 
-	- [CUDA](https://github.com/jusherrerama/blur-effect/wiki/CUDA)
+- [CUDA](https://github.com/jusherrerama/blur-effect/wiki/CUDA)
+	Para este caso el numero de hilos podra variar entre 1 y (es recomendable)   tres veces el numero de cores de la gpu .
+
+	Comando de ejecucion de gpu.cu :
 
 	./gpu imageEntrada.png imageSalid.png TamañoKernel NumeroHilos; 
 
